@@ -1,0 +1,41 @@
+# Contexto do Projeto: Quero desenvolver um web browser chamado "Anima",
+que será inspiraod em Pokémon e Digimon. Estilo Idle (sem gráfico), onde teremos a 
+seguinte estrutura:
+- Usuários/Domadores
+Nome do Jogador, E-mail, senha, cores (moeda básica do jogo), cpus (moedas de cash/pagas),
+nivel, exp, exp_máxima, avatar
+- Animadex
+Uma biblioteca onde terão os dados base dos Animas como espécie, elemento (fogo, água e planta),
+classe (DPS, Tank, Mage e Healer), atributos (ataque, ataque_speed, % crítico, inteligência,
+vida, destreza (% de chance de acertar o ataque), mana), 
+imagem (upload de um gif/sprite), skills (que estarão em uma outra tabela) e qual o anima 
+que ele evoluirá, e item necessário para desbloquea-o, e a caracteristica (criança, bestial e modo de combate)
+- Animas
+Uma tabela que herdará os dados da animadex de forma síncrona, porém terá atributos extras
+que serão obtidos conforme o tempo e adicionará algumas informações: (nivel, mana_atual, exp, exp_m, vida_atual,
+nome, principal - se é o anima principal que será usado no jogo, usuário_dono)
+- skills
+Uma outra tabela/tela que terá as skills. Elas terão elemento (fogo, água e planta), com os tipos
+ataque (% do ataque+exta), ataque_continuo (% do ataque+extra e duração), stun (duração e mana), 
+magia (% de inteligencia e mana gasta), defesa (% da defesa e duração) e cura (% inteligencia)
+- inimigos
+parecido com o animadex, elemento (fogo, água e planta), atributos (ataque, ataque_speed, % crítico, inteligência,
+vida, destreza (% de chance de acertar o ataque), tipo (normal ou boss), poderá ter 1 skill + % de
+chance de usar ela em um ataque, imagem(upload), drop (tabela de itens)
+- itens
+droparão os mobs, podendo ser consumiveis ou "key items(usados em quests e afins"), nos
+consumiveis terão itens que aumentam ataque, defesa, aumentam a velocidade de ataque, mana,
+enfim... que melhoram o atributo de acordo com a natureza dele (%, inteiro, etc.)
+- sistema de evolução
+- inventario
+enfim, acho que você entendeu o sentido do projeto.
+
+- Usaremos React, Shadcn (podendo escolher dark/white mode usando o navegador como inicial) e 
+Supabase
+- Sempre que subir uma mudança, suba no github (repositorio https://github.com/yuribrpr/anima3)
+- Sempre mande também o script necessário pra rodar no Supabase
+- Use variáveis de ambiente para facilitar o deploy (nunca chumbe localhost)
+- sempre use como referencia minimalismo, aproveite 100% dos recursos e bibliotecas do shadcn e icones
+modernos.
+- atue como um engenheiro de software experiente em react e tão bom quanto com UX
+*** Nunca altere, crie, invente ou quebre nada além do que foi solicitado
